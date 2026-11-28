@@ -1,0 +1,9 @@
+# Keine zusätzlichen Requirements - nur Python Standardbibliothek
+# Python 3.7+
+
+# Optional für erweiterte Funktionen (kann später hinzugefügt werden)
+# python-dotenv>=0.19.0
+# toastedmarshmallow>=1.0.0  # für bessere E-Mail Parsing
+# beautifulsoup4>=4.9.0  # für HTML E-Mail Parsing
+# lxml>=4.6.0
+# dateparser>=1.0.0  # für besseres Date Parsing
